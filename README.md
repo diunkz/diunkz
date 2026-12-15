@@ -1,13 +1,13 @@
 ### <div align="center">I'm Noah Diunkz, a Computer Science graduate, Data Engineer & Software Developer 👨‍💻. I started coding in 2015 and currently focus on building data solutions and developing software projects. 🚀</div>
   
 
-- 🔭 I’m currently working on [Eldorado Research Institute](https://www.eldorado.org.br/)  
+- 🔭 I’m currently working at [Eldorado Research Institute](https://www.eldorado.org.br/);
   
 
-- 🌱 I’m currently learning Data Science tools  
+- 🌱 I'm constantly learning and exploring new Data Engineering tools;
   
 
-- ⚡ Fun fact: I like to play LoL and Valorant    
+- ⚡ Fun fact: I like to play LoL, Fortnite and Valorant.
 
 
 ## Skills  
