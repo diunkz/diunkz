@@ -1,4 +1,4 @@
-### <div align="center">I'm Noah Diunkz, a Computer Science Student, Data Scientist, Data Engineer and Developer 👨‍💻 working since 2015 🚀</div>  
+### <div align="center">I'm Noah Diunkz, a Computer Science graduate, Data Engineer & Software Developer 👨‍💻. I started coding in 2015 and currently focus on building data solutions and developing software projects. 🚀</div>
   
 
 - 🔭 I’m currently working on [Eldorado Research Institute](https://www.eldorado.org.br/)  
